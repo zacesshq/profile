@@ -22,5 +22,8 @@
     "esbuild": "0.28.2",
     "typescript": "7.0.2",
     "web-ext": "10.9.0"
+  },
+  "overrides": {
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.8"
   }
 }

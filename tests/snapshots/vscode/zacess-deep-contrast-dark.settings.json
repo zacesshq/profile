@@ -51,7 +51,7 @@
     "tab.border": "#00ffff",
     "panel.background": "#000000",
     "panel.border": "#00ffff",
-    "gitDecoration.addedResourceForeground": "#00f000",
+    "gitDecoration.addedResourceForeground": "#38f216",
     "gitDecoration.deletedResourceForeground": "#ffaa7c",
     "gitDecoration.modifiedResourceForeground": "#67aeff",
     "terminal.background": "#000000",
@@ -82,7 +82,7 @@
       {
         "name": "added",
         "scope": ["markup.inserted"],
-        "settings": { "foreground": "#00f000", "fontStyle": "" }
+        "settings": { "foreground": "#38f216", "fontStyle": "" }
       },
       {
         "name": "attribute",
@@ -97,17 +97,17 @@
       {
         "name": "comment",
         "scope": ["comment", "punctuation.definition.comment"],
-        "settings": { "foreground": "#00c600", "fontStyle": "italic" }
+        "settings": { "foreground": "#97e008", "fontStyle": "italic" }
       },
       {
         "name": "control",
         "scope": ["keyword.control"],
-        "settings": { "foreground": "#ffabfd", "fontStyle": "bold" }
+        "settings": { "foreground": "#f9affa", "fontStyle": "bold" }
       },
       {
         "name": "function",
         "scope": ["entity.name.function", "support.function", "meta.function-call.generic"],
-        "settings": { "foreground": "#ffdf5a", "fontStyle": "" }
+        "settings": { "foreground": "#ffed79", "fontStyle": "" }
       },
       {
         "name": "invalid",
@@ -122,7 +122,7 @@
       {
         "name": "number",
         "scope": ["constant.numeric", "constant.language"],
-        "settings": { "foreground": "#e19e00", "fontStyle": "" }
+        "settings": { "foreground": "#bfae31", "fontStyle": "" }
       },
       {
         "name": "operator",

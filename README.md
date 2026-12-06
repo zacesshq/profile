@@ -153,7 +153,7 @@ bars and inactive tabs.
 | `non_text` | 3:1 | Borders and the focus ring on the background and on panels. The selection block against the background |
 | `overlay` | 4.5:1 | Every syntax colour over the current line and over a soft selection. Muted text, links, errors, warnings, information and the accent over the current line |
 | `terminal` | 7:1 | The sixteen ANSI colours on the background, apart from slots listed as background fills |
-| `terminal_dim` | 4.5:1 | ANSI slots a profile lists in `palette.terminal.dim`, which four of the light starter profiles use to keep their colours vivid |
+| `terminal_dim` | 4.5:1 | ANSI slots a profile lists in `palette.terminal.dim`, which Zacess Light and Zacess Cream use to keep their colours vivid |
 | `highlight_distance` | 0.08 | OKLab distance between the background and both the current line and a soft selection, so each stays visible |
 | `colour_vision_distance` | 0.04 | OKLab distance between paired colours under simulated protanopia, deuteranopia and tritanopia (Machado, Oliveira and Fernandes, 2009) |
 | `tone_difference` | 0.05 | Difference in tone, the cube root of relative luminance, between paired colours, so they differ with no colour vision at all |

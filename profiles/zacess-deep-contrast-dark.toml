@@ -1,5 +1,5 @@
 # the Zacess Deep Contrast Dark theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess Deep Contrast Dark"
@@ -50,21 +50,21 @@ info = "#59a4f9"
 
 [palette.syntax]
 keyword = "#67aeff"
-control = "#ffabfd"
-function = "#ffdf5a"
+control = "#f9affa"
+function = "#ffed79"
 type = "#00ebb1"
 variable = "#ffffff"
 parameter = "#ffffff"
 property = "#c195ff"
 string = "#ffaa7c"
-number = "#e19e00"
-comment = "#00c600"
+number = "#bfae31"
+comment = "#97e008"
 operator = "#ffffff"
 tag = "#67aeff"
 attribute = "#c195ff"
 regex = "#ff80c5"
 invalid = "#fd8b78"
-added = "#00f000"
+added = "#38f216"
 removed = "#ffaa7c"
 changed = "#67aeff"
 

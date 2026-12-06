@@ -582,6 +582,9 @@ mod tests {
         .unwrap();
         let mut profile = Profile::parse(&text).unwrap();
         profile.palette.warning = Some("#6f4e1b".parse().unwrap());
+        // the error colour of that time too, so the candidate stays clear of the error and
+        // warning pair rule and the panel is the only thing it fails on
+        profile.palette.error = Some("#8b0000".parse().unwrap());
         profile.palette.surface_alt = Some("#efefef".parse().unwrap());
         let fails: Vec<String> = check(&profile)
             .unwrap()

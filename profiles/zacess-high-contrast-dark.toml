@@ -1,5 +1,5 @@
 # the Zacess High Contrast Dark theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess High Contrast Dark"
@@ -49,15 +49,15 @@ warning = "#ffd28a"
 info = "#a9d4ff"
 
 [palette.syntax]
-keyword = "#f5c400"
+keyword = "#f0f87f"
 control = "#ffcdf0"
-function = "#8fd0ff"
-type = "#00f4e0"
+function = "#b8c4fc"
+type = "#28f6cb"
 variable = "#ffffff"
-parameter = "#ffcf9e"
-property = "#c9a8ff"
-string = "#20fe34"
-number = "#ffb27a"
+parameter = "#febea7"
+property = "#c7a4fb"
+string = "#82f51d"
+number = "#efa267"
 comment = "#c7b404"
 operator = "#ffffff"
 tag = "#f5c400"

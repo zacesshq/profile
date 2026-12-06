@@ -1,5 +1,5 @@
 # the Zacess High Contrast Light theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess High Contrast Light"
@@ -44,22 +44,22 @@ selection_background = "#015f5e"
 selection_foreground = "#ffffff"
 selection_soft = "#00d3d0"
 line_highlight = "#c3e5fe"
-error = "#8b0000"
+error = "#8d0e3f"
 # was #5a3a00, which matched the error colour in tone and merged with it under simulated colour
 # vision deficiencies; this burnt orange is the most colourful shade that keeps them apart at 7:1
 warning = "#4e1c00"
 info = "#00337f"
 
 [palette.syntax]
-keyword = "#4b0091"
-control = "#8a0046"
-function = "#00347f"
+keyword = "#530091"
+control = "#8e004c"
+function = "#00105d"
 type = "#004f4e"
 variable = "#000000"
-parameter = "#6b3100"
+parameter = "#6f352e"
 property = "#1e0090"
-string = "#005518"
-number = "#521e00"
+string = "#374e00"
+number = "#4e1d00"
 comment = "#1701fb"
 operator = "#000000"
 tag = "#4b0091"
@@ -68,13 +68,12 @@ regex = "#720030"
 invalid = "#600000"
 added = "#005518"
 removed = "#4a0000"
-changed = "#00307a"
+changed = "#002a74"
 
 [palette.terminal]
 ansi = [
-    "#000000", "#ca0000", "#017424", "#875b00",
-    "#005bdc", "#b400ac", "#006f6e", "#3d3d3d",
-    "#333333", "#e90100", "#018726", "#9c6a01",
-    "#016eee", "#cf00c6", "#028181", "#000000",
+    "#000000", "#960101", "#015518", "#634200",
+    "#0142a4", "#84007e", "#035251", "#3d3d3d",
+    "#333333", "#b30201", "#00661a", "#775001",
+    "#0153b7", "#9f0398", "#036262", "#000000",
 ]
-dim = [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14]

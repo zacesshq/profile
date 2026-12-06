@@ -1,5 +1,5 @@
 # the Zacess Cream theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess Cream"
@@ -44,7 +44,7 @@ selection_background = "#7401ca"
 selection_foreground = "#fdf6e3"
 selection_soft = "#c8a9ff"
 line_highlight = "#c8dadd"
-error = "#770004"
+error = "#62031e"
 # was #513100, which matched the error colour in tone and merged with it under simulated colour
 # vision deficiencies; this burnt orange is the most colourful shade that keeps them apart at 7:1
 warning = "#803200"
@@ -52,14 +52,14 @@ info = "#00357a"
 
 [palette.syntax]
 keyword = "#530093"
-control = "#550036"
-function = "#004498"
+control = "#3b0849"
+function = "#3524cc"
 type = "#003232"
 variable = "#000000"
-parameter = "#441f00"
+parameter = "#522a24"
 property = "#020068"
-string = "#00440c"
-number = "#451700"
+string = "#264002"
+number = "#3d0f00"
 comment = "#8b0162"
 operator = "#000000"
 tag = "#530093"

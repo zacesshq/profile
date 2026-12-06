@@ -1,5 +1,5 @@
 # the Zacess Light theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess Light"
@@ -44,22 +44,22 @@ selection_background = "#0150b2"
 selection_foreground = "#ffffff"
 selection_soft = "#9bc3ff"
 line_highlight = "#d6dde8"
-error = "#810005"
+error = "#6b0422"
 # was #583600, which matched the error colour in tone and merged with it under simulated colour
 # vision deficiencies; this burnt orange is the most colourful shade that keeps them apart at 7:1
 warning = "#843800"
 info = "#003a84"
 
 [palette.syntax]
-keyword = "#59029f"
-control = "#5e003c"
+keyword = "#030091"
+control = "#6b0243"
 function = "#0049a3"
-type = "#003737"
+type = "#014353"
 variable = "#111111"
-parameter = "#4c2300"
+parameter = "#653931"
 property = "#030075"
-string = "#004a0e"
-number = "#4c1b00"
+string = "#264607"
+number = "#431301"
 comment = "#97016b"
 operator = "#111111"
 tag = "#59029f"

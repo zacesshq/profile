@@ -1,5 +1,5 @@
 # the Zacess Yellow on Black theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess Yellow on Black"
@@ -44,20 +44,20 @@ selection_background = "#09bcc4"
 selection_foreground = "#000000"
 selection_soft = "#024b4e"
 line_highlight = "#262626"
-error = "#ffbeb5"
+error = "#fab7af"
 warning = "#ffd8ab"
 info = "#a6d2ff"
 
 [palette.syntax]
 keyword = "#ffffff"
-control = "#0cedf6"
-function = "#88c3ff"
-type = "#e5c7ff"
+control = "#3df7fd"
+function = "#90cbfe"
+type = "#c9a7d5"
 variable = "#ffeb3b"
-parameter = "#ffcca3"
+parameter = "#f6c0a6"
 property = "#ffffff"
-string = "#43f480"
-number = "#ffa77e"
+string = "#7cfd8c"
+number = "#f8a17a"
 comment = "#88c200"
 operator = "#ffeb3b"
 tag = "#ffffff"

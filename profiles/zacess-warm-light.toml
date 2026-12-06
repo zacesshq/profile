@@ -1,5 +1,5 @@
 # the Zacess Warm Light theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 # a gentler pair: the themes hold it to a 4.5:1 text floor rather than 7:1, so the profile states
 # the same floor and is checked against it
 
@@ -44,31 +44,31 @@ cursor = "#5b1301"
 cursor_text = "#f4ead5"
 selection_background = "#215779"
 selection_foreground = "#f4ead5"
-selection_soft = "#a0d2fe"
+selection_soft = "#9dcffb"
 line_highlight = "#d0cec0"
 error = "#710205"
-warning = "#623d02"
+warning = "#6f470d"
 info = "#01385c"
 
 [palette.syntax]
-keyword = "#832a01"
-control = "#760244"
-function = "#744f01"
-type = "#045247"
+keyword = "#901631"
+control = "#6d043e"
+function = "#794b09"
+type = "#2f4b31"
 variable = "#342410"
-parameter = "#723902"
-property = "#02318d"
-string = "#04523a"
-number = "#962b70"
-comment = "#625240"
+parameter = "#3f0f00"
+property = "#012e89"
+string = "#064f51"
+number = "#630772"
+comment = "#3f3c09"
 operator = "#342410"
 tag = "#930e04"
-attribute = "#8c4105"
-regex = "#064045"
+attribute = "#95370a"
+regex = "#043d42"
 invalid = "#62020b"
-added = "#08651b"
-removed = "#790411"
-changed = "#04488d"
+added = "#3a5f18"
+removed = "#6f050f"
+changed = "#074687"
 
 [palette.terminal]
 ansi = [

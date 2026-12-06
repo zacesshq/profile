@@ -49,15 +49,15 @@ starter profile drops below 7:1.
 | Profile | Text on background | Lowest syntax colour | Lowest interface text | Lowest over a highlight | Selection | Cursor |
 | --- | --- | --- | --- | --- | --- | --- |
 | Zacess Light | 18.88:1 | 7.08:1 (comment on panels) | 7.04:1 (warning on panels) | 4.59:1 (comment on a soft selection) | 7.52:1 | 18.88:1 |
-| Zacess Dark | 17.18:1 | 7.21:1 (comment on panels) | 8.04:1 (link on panels) | 4.57:1 (comment on a soft selection) | 8.97:1 | 13.08:1 |
-| Zacess Yellow on Black | 17.19:1 | 9.03:1 (comment on panels) | 12.29:1 (error on panels) | 4.60:1 (comment on a soft selection) | 9.00:1 | 17.19:1 |
+| Zacess Dark | 17.18:1 | 7.32:1 (removed on panels) | 8.04:1 (link on panels) | 4.64:1 (removed on a soft selection) | 8.97:1 | 13.08:1 |
+| Zacess Yellow on Black | 17.19:1 | 9.03:1 (comment on panels) | 11.52:1 (error on panels) | 4.60:1 (comment on a soft selection) | 9.00:1 | 17.19:1 |
 | Zacess Cream | 19.46:1 | 7.24:1 (added on panels) | 7.04:1 (warning on panels) | 4.58:1 (added on a soft selection) | 7.48:1 | 19.46:1 |
 | Zacess High Contrast Dark | 21.00:1 | 9.09:1 (comment on panels) | 9.64:1 (error on panels) | 4.59:1 (comment on a soft selection) | 9.02:1 | 12.77:1 |
-| Zacess High Contrast Light | 21.00:1 | 7.50:1 (comment on panels) | 8.58:1 (link on panels) | 4.61:1 (comment on a soft selection) | 7.50:1 | 21.00:1 |
+| Zacess High Contrast Light | 21.00:1 | 7.50:1 (comment on panels) | 8.05:1 (error on panels) | 4.61:1 (comment on a soft selection) | 7.50:1 | 21.00:1 |
 | Zacess Deep Contrast Dark | 21.00:1 | 8.49:1 (property on panels) | 7.63:1 (information on panels) | 4.60:1 (property on a soft selection) | 9.01:1 | 19.55:1 |
 | Zacess Deep Contrast Light | 21.00:1 | 7.71:1 (number) | 7.00:1 (link) | 4.88:1 (link on the current line) | 7.47:1 | 21.00:1 |
-| Zacess Warm Dark | 11.77:1 | 7.19:1 (type on panels) | 8.16:1 (error on panels) | 4.63:1 (type on a soft selection) | 7.93:1 | 11.44:1 |
-| Zacess Warm Light | 12.50:1 | 5.14:1 (added on panels) | 6.52:1 (link on panels) | 4.55:1 (added on a soft selection) | 6.50:1 | 11.42:1 |
+| Zacess Warm Dark | 11.77:1 | 7.19:1 (type on panels) | 7.59:1 (error on panels) | 4.63:1 (type on a soft selection) | 7.93:1 | 11.44:1 |
+| Zacess Warm Light | 12.50:1 | 5.25:1 (attribute on panels) | 5.75:1 (warning on panels) | 4.50:1 (attribute on a soft selection) | 6.50:1 | 11.42:1 |
 
 | Profile | Lowest border, focus ring or selection block | Lowest terminal colour | Current line from the background (OKLab) |
 | --- | --- | --- | --- |
@@ -66,9 +66,9 @@ starter profile drops below 7:1.
 | Zacess Yellow on Black | 4.52:1 (border on panels) | 8.32:1 (black) | 0.268 |
 | Zacess Cream | 4.57:1 (border on panels) | 4.67:1 (bright green, a dim slot) | 0.105 |
 | Zacess High Contrast Dark | 7.87:1 (border on panels) | 10.01:1 (black) | 0.268 |
-| Zacess High Contrast Light | 7.50:1 (selection block) | 4.67:1 (bright green, a dim slot) | 0.106 |
+| Zacess High Contrast Light | 7.50:1 (selection block) | 7.14:1 (bright magenta) | 0.106 |
 | Zacess Deep Contrast Dark | 9.01:1 (selection block) | 7.01:1 (blue) | 0.268 |
-| Zacess Deep Contrast Light | 6.60:1 (focus ring) | 4.52:1 (yellow, a dim slot) | 0.134 |
+| Zacess Deep Contrast Light | 6.60:1 (focus ring) | 7.00:1 (white) | 0.134 |
 | Zacess Warm Dark | 4.63:1 (border on panels) | 6.86:1 (black) | 0.091 |
 | Zacess Warm Light | 3.43:1 (border on panels) | 5.25:1 (bright yellow) | 0.091 |
 
@@ -77,16 +77,16 @@ rest join roles with different font styles.
 
 | Profile | Smallest tone difference (floor 0.05) | Smallest distance under a simulation (floor 0.04) |
 | --- | --- | --- |
-| Zacess Light | 0.053 (function and string) | 0.045 (error and warning, tritanopia) |
-| Zacess Dark | 0.052 (error and warning) | 0.050 (error and warning, tritanopia) |
-| Zacess Yellow on Black | 0.051 (error and warning) | 0.040 (string and number, deuteranopia) |
-| Zacess Cream | 0.053 (function and string) | 0.047 (string and invalid, deuteranopia) |
-| Zacess High Contrast Dark | 0.053 (function and property) | 0.041 (function and property, deuteranopia) |
-| Zacess High Contrast Light | 0.052 (function and type) | 0.041 (error and warning, deuteranopia) |
-| Zacess Deep Contrast Dark | 0.052 (added and removed) | 0.045 (string and number, tritanopia) |
-| Zacess Deep Contrast Light | 0.051 (control and keyword) | 0.051 (error and warning, protanopia) |
-| Zacess Warm Dark | 0.055 (removed and changed) | 0.045 (function and variable, tritanopia) |
-| Zacess Warm Light | 0.050 (function and type) | 0.041 (error and warning, deuteranopia) |
+| Zacess Light | 0.055 (control and keyword) | 0.047 (string and invalid, deuteranopia) |
+| Zacess Dark | 0.056 (property and string) | 0.057 (control and keyword, tritanopia) |
+| Zacess Yellow on Black | 0.057 (function and type) | 0.060 (function and type, deuteranopia) |
+| Zacess Cream | 0.055 (function and string) | 0.048 (string and invalid, deuteranopia) |
+| Zacess High Contrast Dark | 0.055 (added and changed) | 0.054 (function and property, deuteranopia) |
+| Zacess High Contrast Light | 0.056 (attribute and string) | 0.043 (attribute and string, deuteranopia) |
+| Zacess Deep Contrast Dark | 0.055 (string and number) | 0.054 (string and invalid, deuteranopia) |
+| Zacess Deep Contrast Light | 0.053 (added and changed) | 0.056 (type and property, tritanopia) |
+| Zacess Warm Dark | 0.053 (number and operator) | 0.057 (number and operator, tritanopia) |
+| Zacess Warm Light | 0.053 (function and string) | 0.043 (property and string, tritanopia) |
 
 > [!NOTE]
 > The Zacess themes do not pair errors with warnings. In five of their palettes the two share a tone
@@ -95,8 +95,9 @@ rest join roles with different font styles.
 > colour beside the new one. Every other colour matches the themes.
 
 > [!NOTE]
-> Four of the light profiles list their twelve coloured terminal slots in `palette.terminal.dim`, so
-> those slots are held to 4.5:1 rather than 7:1. That is the Zacess themes' own allowance, kept so
+> Zacess Light and Zacess Cream list their twelve coloured terminal slots in `palette.terminal.dim`, so
+> those slots are held to 4.5:1 rather than 7:1. Zacess High Contrast Light and Zacess Deep Contrast
+> Light list none: every one of their 16 terminal colours keeps 7:1 or more. That is the Zacess themes' own allowance, kept so
 > red, green and blue stay recognisable on white. Set `terminal_dim = 7.0` in your copy to hold every
 > slot to 7:1. `check` will then name each slot that misses. Zacess Warm Light lists no dim slots,
 > since its whole terminal floor is already 4.5:1.

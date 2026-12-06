@@ -1,5 +1,5 @@
 # the Zacess Warm Dark theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 # a gentler pair: the themes hold it to a 4.5:1 text floor rather than 7:1, so the profile states
 # the same floor and is checked against it
 
@@ -46,27 +46,27 @@ selection_background = "#7abad3"
 selection_foreground = "#211b17"
 selection_soft = "#2c465c"
 line_highlight = "#36322d"
-error = "#fca8a1"
+error = "#f5a19e"
 warning = "#fac97c"
 info = "#aad3f1"
 
 [palette.syntax]
-keyword = "#f69d74"
-control = "#ffafc0"
-function = "#ffe8a1"
+keyword = "#fd9c3e"
+control = "#fcafca"
+function = "#fefca8"
 type = "#71c0b6"
 variable = "#e5d5b6"
-parameter = "#ffd1ad"
+parameter = "#fed6b1"
 property = "#a4c9e9"
-string = "#abba6f"
-number = "#ecb4d8"
+string = "#a0bd77"
+number = "#d2bcef"
 comment = "#beb19e"
 operator = "#e5d5b6"
 tag = "#f89b7b"
 attribute = "#ffce9f"
 regex = "#a6e3cd"
 invalid = "#ffb1aa"
-added = "#94be7d"
+added = "#8ec171"
 removed = "#ffb1aa"
 changed = "#b6dbfc"
 

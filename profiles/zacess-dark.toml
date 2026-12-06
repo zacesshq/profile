@@ -1,5 +1,5 @@
 # the Zacess Dark theme as a profile, one of the ten starter profiles
-# colours from the Zacess themes palette 0.12.1
+# colours from the Zacess themes palette 1.2.0
 
 spec_version = 1
 name = "Zacess Dark"
@@ -47,20 +47,20 @@ line_highlight = "#2f2f2f"
 error = "#ffccc4"
 # was #ffd182, which matched the error colour in tone and merged with it under simulated colour
 # vision deficiencies; this is the nearest lightness on the same hue that keeps them apart
-warning = "#edc071"
+warning = "#e9b45a"
 info = "#bddaff"
 
 [palette.syntax]
-keyword = "#d3bdff"
-control = "#ffd2e6"
+keyword = "#eac9fd"
+control = "#fbe0fd"
 function = "#84b7fa"
-type = "#03dedd"
+type = "#23dfd0"
 variable = "#f5f5f5"
 parameter = "#ffb97f"
 property = "#c5e1ff"
-string = "#1ee646"
+string = "#92e118"
 number = "#ffd9ba"
-comment = "#80c201"
+comment = "#8fc13c"
 operator = "#f5f5f5"
 tag = "#d3bdff"
 attribute = "#ffdb9e"

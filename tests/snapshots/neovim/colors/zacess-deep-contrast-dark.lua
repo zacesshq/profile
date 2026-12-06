@@ -33,15 +33,15 @@ local c = {
 }
 
 local s = {
-  added = "#00f000",
+  added = "#38f216",
   attribute = "#c195ff",
   changed = "#67aeff",
-  comment = "#00c600",
-  control = "#ffabfd",
-  ["function"] = "#ffdf5a",
+  comment = "#97e008",
+  control = "#f9affa",
+  ["function"] = "#ffed79",
   invalid = "#fd8b78",
   keyword = "#67aeff",
-  number = "#e19e00",
+  number = "#bfae31",
   operator = "#ffffff",
   parameter = "#ffffff",
   property = "#c195ff",

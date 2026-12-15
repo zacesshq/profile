@@ -7,6 +7,8 @@ Every notable change to Zacess Profile is listed here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Changed
 
 - The Zacess Warm Light profile carries the colours of
@@ -14,6 +16,7 @@ Every notable change to Zacess Profile is listed here. The format follows
   is darker, so it stands apart from the current line by lightness as well as hue. Nine syntax
   colours moved with it. The other nine profiles already match that release.
 - ACCESSIBILITY.md lists the newly measured ratios and closest pairs for Zacess Warm Light.
+- Routine tidy-up.
 
 ## [1.0.1] - 2026-12-06
 
@@ -195,7 +198,8 @@ Every notable change to Zacess Profile is listed here. The format follows
 
 - Routine tidy-up.
 
-[Unreleased]: https://github.com/zacesshq/profile/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/zacesshq/profile/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/zacesshq/profile/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/zacesshq/profile/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/zacesshq/profile/compare/v0.2.2...v1.0.0
 [0.2.2]: https://github.com/zacesshq/profile/compare/v0.2.1...v0.2.2

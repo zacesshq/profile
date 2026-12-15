@@ -87,10 +87,10 @@ portable program with the command alias `zprf`.
 The **Submit to winget** job in `release.yml` opens the pull request for each new version from the
 fork `zaccesss/winget-pkgs`, using [WinGet Releaser](https://github.com/vedantmgoyal9/winget-releaser)
 and the `WINGET_TOKEN` secret. It builds the new manifests from the last version already in
-winget-pkgs, so the first version of a package is always submitted by hand. Zacess.Profile 0.2.0
-was submitted that way and is
-[pending review](https://github.com/microsoft/winget-pkgs/pull/471488). Until it is accepted the
-job skips with a note in the run summary. It submits every version after that by itself. To submit
+winget-pkgs, so the first version of a package is always submitted by hand. Zacess.Profile 1.0.1
+was submitted that way and has been
+[accepted](https://github.com/microsoft/winget-pkgs/pull/471488), so the job submits every version
+after it by itself. To submit
 by hand:
 
 1. Fill the manifests from the release files:

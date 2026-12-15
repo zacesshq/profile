@@ -7,6 +7,14 @@ Every notable change to Zacess Profile is listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The Zacess Warm Light profile carries the colours of
+  [Zacess Themes 1.4.0](https://github.com/zacesshq/themes/releases/tag/v1.4.0). The soft selection
+  is darker, so it stands apart from the current line by lightness as well as hue. Nine syntax
+  colours moved with it. The other nine profiles already match that release.
+- ACCESSIBILITY.md lists the newly measured ratios and closest pairs for Zacess Warm Light.
+
 ## [1.0.1] - 2026-12-06
 
 ### Changed

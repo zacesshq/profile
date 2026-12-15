@@ -65,18 +65,20 @@ jobs:
         run: cargo test --locked
 
   binaries:
-    # the same five builds the release workflow makes, so a pull request that breaks one is caught
-    # before a tag is pushed rather than after
+    # the same five targets the release workflow builds, so a pull request that breaks one is caught
+    # before a tag is pushed rather than after. The two Apple ones are built on Linux, because
+    # GitHub often has no Mac runner free and cancels the job. The macOS job above still builds the
+    # arm64 binary on a real Mac and checks every profile with it
     name: Release binary for ${{ matrix.target }}
     strategy:
       fail-fast: false
       matrix:
         include:
           - target: aarch64-apple-darwin
-            os: macos-latest
-            runs: true
+            os: ubuntu-latest
+            runs: false
           - target: x86_64-apple-darwin
-            os: macos-latest
+            os: ubuntu-latest
             runs: false
           - target: x86_64-unknown-linux-musl
             os: ubuntu-latest
@@ -106,7 +108,22 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           key: ${{ matrix.target }}
+      - name: Set up the Apple cross linker
+        if: contains(matrix.target, 'apple')
+        run: |
+          python3 -m venv "$RUNNER_TEMP/zigbuild"
+          "$RUNNER_TEMP/zigbuild/bin/pip" install --no-deps --require-hashes --only-binary :all: -r .github/zigbuild-requirements.txt
+          echo "$RUNNER_TEMP/zigbuild/bin" >> "$GITHUB_PATH"
+      - name: Build for Apple
+        if: contains(matrix.target, 'apple')
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          cargo zigbuild --release --locked --target "$TARGET"
+          # a wrong linker can leave a file that is not a Mac program, so the format is checked too
+          file "target/$TARGET/release/zprf" | tee /dev/stderr | grep -q 'Mach-O 64-bit'
       - name: Build
+        if: ${{ !contains(matrix.target, 'apple') }}
         run: cargo build --release --locked --target ${{ matrix.target }}
       - name: Check every shipped profile with the built binary
         if: matrix.runs

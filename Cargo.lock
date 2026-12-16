@@ -336,6 +336,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "unicode-width"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557"
+
+[[package]]
 name = "utf8parse"
 version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -363,6 +369,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
 
 [[package]]
+name = "zacess-contrast-core"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "df05a8ab9baa7e6a58f1ddc145b1addc4d81c45e911372b197eb8a1f2dc62cef"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "zacess-profile"
 version = "1.1.0"
 dependencies = [
@@ -373,6 +388,17 @@ dependencies = [
  "serde",
  "serde_json",
  "toml",
+ "zacess-terminal",
+]
+
+[[package]]
+name = "zacess-terminal"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "74675cee7f3e813745dc15b6ad138d27f28edb5474b84736a1e9a71bab89afe0"
+dependencies = [
+ "unicode-width",
+ "zacess-contrast-core",
 ]
 
 [[package]]

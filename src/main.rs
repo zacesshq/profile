@@ -9,6 +9,7 @@ use zacess_profile::check::Kind;
 use zacess_profile::profile::Profile;
 use zacess_profile::watch::{self, Follow};
 use zacess_profile::{check, checked, derive, osc, render};
+use zacess_terminal::Output;
 
 /// One accessibility profile for every app.
 ///
@@ -261,12 +262,9 @@ fn check_one(path: &Path, verbose: bool, no_derive: bool) -> Result<bool> {
     let gaps = no_derive && !derived.filled.is_empty();
     let ok = fails.is_empty() && !gaps;
     let c = &profile.needs.contrast;
-    println!(
-        "{} {} ({})",
-        if ok { "pass" } else { "FAIL" },
-        path.display(),
-        profile.name
-    );
+    // no palette is passed, so the label stays plain text for scripts that read it
+    let label = Output::detect(&std::io::stdout(), None).profile_result(ok);
+    println!("{label} {} ({})", path.display(), profile.name);
     println!(
         "     {} pairs against text {}:1, non-text {}:1, overlay {}:1, terminal {}:1 and dim terminal {}:1, \
          with paired colours {} apart in tone and {} under colour vision deficiencies{}",

@@ -7,6 +7,12 @@ Every notable change to Zacess Profile is listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- `zprf check` takes its `pass` and `FAIL` labels from the
+  [zacess-terminal](https://crates.io/crates/zacess-terminal) crate, which the other Zacess command
+  line tools can share. The output is the same as before.
+
 ## [1.1.0] - 2026-12-15
 
 ### Changed

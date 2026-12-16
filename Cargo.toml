@@ -34,6 +34,8 @@ minijinja = { version = "3.0", features = ["json", "serde"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 toml = "1.2"
+# 0.2.1 is the first version that builds on the rust-version above
+zacess-terminal = "0.2.1"
 
 [dev-dependencies]
 regex = "1"

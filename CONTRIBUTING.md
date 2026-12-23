@@ -88,7 +88,7 @@ The same test fails if any other starter profile states less than 7:1.
    `extension/package.json` with `npm version X.Y.Z --no-git-tag-version`, which the manifests are
    built from. `cargo test` fails until they all match. Move the Unreleased section of `CHANGELOG.md` under the new version.
 2. Merge that, then push a signed `vX.Y.Z` tag and make the GitHub release from it.
-3. [`release.yml`](.github/workflows/release.yml) attaches the binaries and their sums, then
+3. Publishing the release starts [`release.yml`](.github/workflows/release.yml). It attaches the binaries and their sums, then
    publishes the crate. [packaging/README.md](packaging/README.md) covers Homebrew and winget.
 
 ## Project conventions

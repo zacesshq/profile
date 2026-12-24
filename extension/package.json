@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "build": "npm run typecheck && node build.mjs",
     "test": "playwright test",
-    "lint:firefox": "web-ext lint --source-dir dist/firefox",
+    "lint:firefox": "node --import ./domutils-compat.mjs node_modules/web-ext/bin/web-ext.js lint --source-dir dist/firefox",
     "store:screenshot": "node store/capture.mjs"
   },
   "dependencies": {
@@ -25,6 +25,8 @@
   },
   "overrides": {
     "minimatch@>=7.0.0 <11.0.8": "^11.0.8",
-    "css-what@>=3.0.0 <8.1.0": "^8.1.0"
+    "css-what@>=3.0.0 <8.1.0": "^8.1.0",
+    "domutils@<4.1.0": "^4.1.0",
+    "parse5@<8.1.1": "^8.1.1"
   }
 }

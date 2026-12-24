@@ -68,3 +68,6 @@ npm run lint:firefox
 `npm test` loads the Chrome build in Chromium with Playwright, loads a profile through the options
 page and checks the computed styles of a local test page. `npm run lint:firefox` runs `web-ext lint`
 on the Firefox build. CI runs both on every pull request.
+
+`domutils-compat.mjs` lets `web-ext` run on the patched `domutils` until `cheerio` is released with
+it.

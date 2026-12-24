@@ -41,14 +41,9 @@ anything that breaks it:
   [JSON Schema](spec/profile.schema.json), versioned apart from the tool, so any app can read a
   profile without it.
 
-```mermaid
-flowchart LR
-    P["profile.toml<br/>needs plus any colours"] --> D["derive<br/>fill the gaps in OKLCH"]
-    D --> C{"check<br/>every pair against the floors<br/>and under colour vision simulation"}
-    C -- "a pair fails" --> F["stop and name<br/>the pair and its value"]
-    C -- "every pair passes" --> R["render or watch<br/>config files for each target"]
-    C -- "every pair passes" --> A["apply --live<br/>OSC 4, 10, 11 and 12"]
-```
+You write what you need in `profile.toml`. The tool fills in the colours you left out, then checks every pair against
+the contrast floors and under colour vision simulation. If a pair fails, it stops and names the pair. If they all pass,
+it writes the config files or changes the terminal straight away.
 
 ## Install
 
